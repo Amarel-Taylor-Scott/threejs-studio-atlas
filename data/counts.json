@@ -1,0 +1,30 @@
+{
+ "aliasLabels": 112,
+ "archives": 60,
+ "changedId": 9,
+ "distinctPublicIds": 9380,
+ "evidence": {
+  "Checkout": 7,
+  "Lead": 8419,
+  "Selected": 228,
+  "Studio": 16,
+  "Tested": 7,
+  "Used": 6
+ },
+ "exampleCount": 622,
+ "excludedIds": {
+  "identityReview": 8,
+  "scopeReview": 21,
+  "unavailableHead": 9,
+  "weakMediaSignal": 659
+ },
+ "included": 8683,
+ "namedTrials": 247,
+ "public": 9397,
+ "requests": 9522,
+ "snapshot": "2026-12-15",
+ "sourceCopies": 8,
+ "techniqueCount": 19,
+ "unclassified": 2894,
+ "unresolved": 125
+}

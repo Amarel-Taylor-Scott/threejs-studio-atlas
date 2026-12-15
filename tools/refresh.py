@@ -78,12 +78,13 @@ def run():
     p.add_argument("names", type=Path, help="one public owner/name per line")
     p.add_argument("output", type=Path, help="local cache, never a credentials file")
     p.add_argument("--batch", type=int, default=25)
+    p.add_argument("--attempts", type=int, default=3)
     p.add_argument("--reserve", type=int, default=500)
     p.add_argument("--timeout", type=int, default=90)
     p.add_argument("--limit", type=int)
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
-    if not 1 <= args.batch <= 50 or args.limit is not None and args.limit < 1:
+    if not 1 <= args.attempts <= 4 or not 1 <= args.batch <= 50 or args.limit is not None and args.limit < 1:
         p.error("Use batch size 1 to 50 and a positive limit")
     if args.output.exists() and not args.resume:
         p.error("Choose a new cache file or use --resume")
@@ -103,7 +104,15 @@ def run():
     with args.output.open("a", encoding="utf-8") as f:
         for base in range(0, len(names), args.batch):
             batch = names[base:base+args.batch]
-            vals, rate = query(batch, args)
+            for attempt in range(args.attempts):
+                try:
+                    vals, rate = query(batch, args)
+                    break
+                except (subprocess.TimeoutExpired, RuntimeError) as exc:
+                    # Avoid retrying explicit API errors such as rate limits.
+                    if attempt+1 == args.attempts or isinstance(exc, RuntimeError) and not str(exc).startswith("No usable"):
+                        raise
+                    print("Retrying interrupted lookup", base, attempt+1, flush=True)
             for record in vals:
                 f.write(json.dumps(record, separators=(',', ':'), sort_keys=True)+"\n")
             f.flush()

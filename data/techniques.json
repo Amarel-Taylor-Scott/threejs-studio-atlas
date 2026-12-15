@@ -1,0 +1,97 @@
+[
+ {
+  "task": "Does the foot return to the same paving stone when changing direction?",
+  "title": "Character motion",
+  "url": "https://maniengine.com/threejsworld/technique/character-animation/"
+ },
+ {
+  "task": "Can the landing compress a soft prop without crossing the floor?",
+  "title": "Collision and weight",
+  "url": "https://maniengine.com/threejsworld/technique/physics/"
+ },
+ {
+  "task": "Does the reflected strip stay wide on enamel and sharp on polished metal?",
+  "title": "Material and light",
+  "url": "https://maniengine.com/threejsworld/technique/materials-lighting/"
+ },
+ {
+  "task": "At the bow, how far apart are the drawn crest and the sampled height?",
+  "title": "Water",
+  "url": "https://maniengine.com/threejsworld/technique/fluid-simulation/"
+ },
+ {
+  "task": "Does fog grade the same tower the same way in adjacent shots?",
+  "title": "Sky",
+  "url": "https://maniengine.com/threejsworld/technique/sky-volumetrics/"
+ },
+ {
+  "task": "Do silhouettes survive a tile boundary and a return trip?",
+  "title": "Terrain",
+  "url": "https://maniengine.com/threejsworld/technique/procedural-terrain/"
+ },
+ {
+  "task": "Can a viewer see the source and direction of every puff?",
+  "title": "Flow",
+  "url": "https://maniengine.com/threejsworld/technique/noise-flow-fields/"
+ },
+ {
+  "task": "Check the edge of a curved stamp at macro range.",
+  "title": "Distance fields",
+  "url": "https://maniengine.com/threejsworld/technique/raymarching-sdf/"
+ },
+ {
+  "task": "Can you keep a legible foreground in front of a dense pattern?",
+  "title": "Fractals",
+  "url": "https://maniengine.com/threejsworld/technique/fractals/"
+ },
+ {
+  "task": "Use a small, clean reference crop to judge missing bounce and contact.",
+  "title": "Transport",
+  "url": "https://maniengine.com/threejsworld/technique/path-tracing/"
+ },
+ {
+  "task": "Does the ink weight stay consistent when the camera doubles its distance?",
+  "title": "Graphic finish",
+  "url": "https://maniengine.com/threejsworld/technique/toon-npr/"
+ },
+ {
+  "task": "Re-import one rig and one transparent prop. Check scale and pivot.",
+  "title": "Asset import",
+  "url": "https://maniengine.com/threejsworld/technique/gltf-loaders/"
+ },
+ {
+  "task": "Can one lamp flicker without duplicating a thousand draw calls?",
+  "title": "Repeated objects",
+  "url": "https://maniengine.com/threejsworld/technique/instancing/"
+ },
+ {
+  "task": "Which node or compute pass actually needs this backend?",
+  "title": "WebGPU and TSL",
+  "url": "https://maniengine.com/threejsworld/technique/webgpu-tsl/"
+ },
+ {
+  "task": "Cut a bright lamp to black. Does an earlier image leak into the new one?",
+  "title": "Finishing",
+  "url": "https://maniengine.com/threejsworld/technique/post-processing/"
+ },
+ {
+  "task": "Does the accent land on the waveform peak and the same output frame?",
+  "title": "Sound",
+  "url": "https://maniengine.com/threejsworld/technique/audio-visualization/"
+ },
+ {
+  "task": "Can a near object pass behind the captured foreground edge?",
+  "title": "Captured space",
+  "url": "https://maniengine.com/threejsworld/technique/gaussian-splatting/"
+ },
+ {
+  "task": "Test a close-up, a skyline and a long navigation path for precision loss.",
+  "title": "Map scale",
+  "url": "https://maniengine.com/threejsworld/technique/maps-3d-tiles/"
+ },
+ {
+  "task": "Test a real headset for scale, comfort and reach.",
+  "title": "Immersive",
+  "url": "https://maniengine.com/threejsworld/technique/webxr/"
+ }
+]

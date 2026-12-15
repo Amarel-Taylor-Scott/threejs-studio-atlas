@@ -2,6 +2,8 @@
 
 A working reference desk for directing a film, designing a procedural set and building a game in the same world. Start with a problem you can see in a frame. Open an upstream example. Keep the intervention small enough to evaluate.
 
+**December 2026** · [8,683 repositories](data/projects.csv) · [622 official Three.js examples](guide/examples.md) · [19 technique pages](data/techniques.csv) · [247 curated trials](https://github.com/Amarel-Taylor-Scott/creative-technology-directory) · [Evidence and limits](guide/records.md)
+
 [Shot and systems guide](guide/production.md) · [Find a technique](guide/discovery.md) · [Run the experiments](https://github.com/Amarel-Taylor-Scott/threejs-scene-lab)
 
 ## Where to start
@@ -15,7 +17,7 @@ A working reference desk for directing a film, designing a procedural set and bu
 | Dialogue feels timed to the subtitles | [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) | Mark jaw closures by ear and compare to an envelope-driven mouth. |
 | A game needs a richer engine | [Babylon.js Playground](https://playground.babylonjs.com/) | Compare a real interaction with the same objects, resolution and timing. |
 
-The first pass collects public project names from earlier studio research and new searches. The GitHub lookup checks identity and licence metadata. A successful lookup carries no execution or reuse claim. Keep private inputs, clips and chat history outside this repository.
+This index joins earlier studio research and new searches by numeric project ID. The GitHub lookup checks identity and licence metadata. A successful lookup carries no execution or reuse claim. Keep private inputs, clips and chat history outside this repository.
 
 ## Refresh a few names
 
