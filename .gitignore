@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.cache/
+*.tmp
+build/
+*.log
+.env*
+.DS_Store
+credentials*
+*.pem
+*.zip
+*.mp4
+node_modules/
+
