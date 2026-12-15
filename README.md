@@ -6,6 +6,27 @@ A working reference desk for directing a film, designing a procedural set and bu
 
 [Shot and systems guide](guide/production.md) · [Find a technique](guide/discovery.md) · [Run the experiments](https://github.com/Amarel-Taylor-Scott/threejs-scene-lab)
 
+## Search the snapshot
+
+Download [Studio-Atlas.html](Studio-Atlas.html) and open the file locally in a modern browser. The interface, diagram and data fit in one self-contained file. GitHub's file view can show a size warning. Use **Download raw file** to get a copy.
+
+![Desktop view of the catalogue, subject filters and evidence panel](guide/desktop.png)
+
+Press `/` to start a search. Try **walk**, **three.js**, **softbody**, **explainer** or the name of a project. The **Related terms** toggle expands a query through a short subject dictionary. Switch it off for literal matches. The first filter narrows the results to production, checked-out source, trials, licence review and other evidence groups. Filter and export without installing code. The **Shortlist** is private to this browser. Browser storage for local files varies, so export the shortlist to keep it. External references open online.
+
+The checked file is 3,337,523 bytes. SHA-256 is `cdc1356efe708d5dec6e45bfc80bf1f4a57c499421c966f57a54bccc8f7bc4a2`. To rebuild or check it, use Python 3.10+ at the repository root.
+
+```sh
+python3 tools/catalogue.py --html build/Studio-Atlas.html
+python3 tools/catalogue.py --check --html Studio-Atlas.html
+```
+
+Optional browser tests use Playwright with Chromium. [Five viewport checks](guide/browser-checks.jsonl) exercised offline search, result filtering, the walk example, detail navigation, bookmarking, persistence and CSV export. Supply the executable path on your machine or omit `--browser` for Playwright's configured Chromium.
+
+```sh
+python3 tools/browser_check.py Studio-Atlas.html --browser /usr/bin/google-chrome
+```
+
 ## Where to start
 
 | What needs work | First source | Decision |

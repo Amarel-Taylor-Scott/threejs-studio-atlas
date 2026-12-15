@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>Studio Atlas · The creative technology index</title>
+<style><!--STYLE--></style>
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M6 3.5h12v17L12 16l-6 4.5Z"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 6V3H3v12h3"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h18l-7-7m7 7-7 7"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M4 17v4h16v-4M12 2v14l-5-5m5 5 5-5"/></symbol>
+</svg>
+<div id="desk">
+<header>
+ <div class="brand"><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 35 10 18 19 1 10Z" fill="#d45132"/><path d="M1 13 18 22 35 13V19L18 28 1 19ZM1 22 18 31 35 22V27L18 36 1 27Z" fill="#24443c"/></svg> Studio Atlas</div>
+ <div class="top"><span class="date">Reference edition &nbsp; / &nbsp; 15 Dec 2026</span><button id="about">About the data</button><button id="collection"><svg class="ic"><use href="#i-star"/></svg><span>Shortlist</span><b id="nStar">0</b></button></div>
+</header>
+<section class="hero">
+ <div class="intro">
+ <div class="small kick">Field guide &nbsp; / &nbsp; Creative technology</div>
+ <h1>What are you building?</h1>
+ <div class="search">
+  <svg class="ic"><use href="#i-search"/></svg>
+  <input type="search" id="q" aria-label="Search all references" placeholder="Try shaders, character rigging, or WebGPU…" autocomplete="off" spellcheck="false">
+  <kbd>/</kbd>
+ </div>
+ <div class="sugg"><span>Explore</span><button data-find="WebGPU">WebGPU</button><button data-find="shader">Shaders</button><button data-find="walk">Walk cycles</button><button data-find="procedural">Procedural</button><button data-find="voice">Voice</button></div>
+ </div>
+ <div class="art"><!--DIAGRAM--></div>
+</section>
+<nav id="types" aria-label="Resource type"></nav>
+<div class="layout">
+ <main id="list">
+ <div id="filters">
+  <div class="selects">
+   <select id="evidence" aria-label="Evidence"><option value="">Any evidence</option></select>
+   <select id="area" aria-label="Subject"><option value="">All subjects</option></select>
+   <select id="sort" aria-label="Sort results"><option value="rank">Best match</option><option value="name">Name A–Z</option><option value="recent">Latest push</option></select>
+   <button id="reset">Reset</button>
+  </div>
+  <label class="toggle"><input type="checkbox" id="expand" checked> Related terms</label>
+ </div>
+ <div class="tableline"><div id="status" aria-live="polite"></div><div id="pageNums"></div></div>
+ <p id="scope"></p>
+ <div id="results"></div>
+ <footer><button id="prev">← &nbsp; Previous</button><span id="current"></span><button id="next">Next &nbsp; →</button></footer>
+ </main>
+ <aside id="info" aria-label="Selected resource" tabindex="-1"></aside>
+</div>
+<div class="bottom"><span>Catalogued on 15 December 2026</span><span>Search works offline. Source links open online.</span><button id="download"><svg class="ic"><use href="#i-file"/></svg> Export results</button></div>
+</div>
+<dialog id="notice"><button id="dismiss" aria-label="Close" class="close"><svg class="ic"><use href="#i-close"/></svg></button><div class="small">Source notes</div>
+<h2>What the catalogue can tell you</h2>
+<p>GitHub returned 9,397 public matches for 9,522 names. Alias resolution gave 9,380 distinct public IDs. This edition keeps 8,683 relevant records with a revision, including 247 suggested trials. The source of a lead can be a directory, prior research or a project note. It does not establish personal endorsement.</p>
+<p>We set aside 125 unresolved lookups. Nine names had changed project IDs. Eight were excluded and one independently selected entry is flagged. Other exclusions include missing revisions and weak subject matches. The Three.js manifest has 622 entries. There are 19 links to selected Three.js World techniques.</p>
+<p><b>Used</b> means part of a working production path. <b>Tested</b> describes a limited exercise. <b>Studio</b> denotes a studio-owned public project. <b>Checkout</b> indicates a source revision present locally. <b>Selected</b> gives an experiment to try. <b>Lead</b> means discovery only.</p>
+<p>Review the source and applicable terms for every project, asset and model. An SPDX label is GitHub metadata. Blank and unclassified licences require further review. No guarantee of suitability, permission or completeness is implied.</p>
+<p>Use the bookmark beside any result. Export the shortlist to keep a copy. This page makes no network requests of its own. Storage for a local file varies by browser.</p>
+<a href="https://github.com/Amarel-Taylor-Scott/threejs-studio-atlas/blob/main/guide/records.md" target="_blank" rel="noopener noreferrer">Read the evidence guide ↗</a></dialog>
+<div id="flash" role="status"></div>
+<script type="application/json" id="index"><!--DATA--></script>
+<script><!--PROGRAM--></script>
+</body></html>
